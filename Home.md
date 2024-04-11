@@ -2,4 +2,4 @@
 
 ### Important links
 [Project proposal](https://docs.google.com/document/d/1jaXagFzUu0jpq4EHKCHvQ7RlQbHAQwZSmdoVq0Y9GQo/edit#heading=h.brkgjcw3i7fl)
-
+[Development plan](https://github.com/KhunakornP/Indian-flight-visualizer/wiki/Development-plan)
