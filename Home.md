@@ -1,8 +1,5 @@
-Welcome to the Indian-flight-visualizer wiki!
-### Current weekly plan
-* 9/4/2024 - 13/4/2024: Proposal revision and project confirmation
-* 13/4/2024 - 15/4/2024: Basic UI framework
-* 16/4/2024 - 20/4/2024: Implementation of features
-* 21/4/2024 - 22/4/2024: Polish, major testing and revision. Update wiki with information
+# Welcome to the Indian-flight-visualizer wiki!
 
-Plan may be subject to change. Any changes will be documented on this page.
+### Important links
+[Project proposal](https://docs.google.com/document/d/1jaXagFzUu0jpq4EHKCHvQ7RlQbHAQwZSmdoVq0Y9GQo/edit#heading=h.brkgjcw3i7fl)
+
