@@ -1,12 +1,18 @@
-## clone the repository
+### Clone the repository
 ```
 git clone https://github.com/KhunakornP/Indian-flight-visualizer.git
 ```
-## navigate to the project directory
+### Navigate to the project directory
 ```
 cd Indian-flight-visualizer
 ```
-## install requirements
+### Install requirements
 ```
 pip install -r requirements.txt
+```
+## If a problem still persists
+
+### Up date pip to latest version
+```
+python -m pip install --upgrade pip
 ```
