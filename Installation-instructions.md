@@ -12,7 +12,7 @@ pip install -r requirements.txt
 ```
 ## If a problem still persists
 
-### Up date pip to latest version
+###  Try updating pip to latest version
 ```
 python -m pip install --upgrade pip
 ```
